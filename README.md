@@ -1,12 +1,12 @@
 # Poker RL Agent
-
+**/德州AI/德州辅助软件源码/ 深度强化学习德州扑克AI / 深度強化學習德州撲克AI/德州AI辅助软件/poker bro/Deep Reinforcement Learning Texas Hold'em AI **  
 [![GitHub stars](https://img.shields.io/github/stars/deepseek7878/poker-rl-agent?style=for-the-badge)](https://github.com/deepseek7878/poker-rl-agent)
 [![GitHub forks](https://img.shields.io/github/forks/deepseek7878/poker-rl-agent?style=for-the-badge)](https://github.com/deepseek7878/poker-rl-agent)
 [![Paper](https://img.shields.io/badge/Paper-Arxiv-blue?style=for-the-badge&logo=arxiv)](https://arxiv.org)
 [![License](https://img.shields.io/github/license/deepseek7878/poker-rl-agent?style=for-the-badge)](https://github.com/deepseek7878/poker-rl-agent/blob/main/LICENSE)
 [![RLlib](https://img.shields.io/badge/RLlib-Supported-orange?style=for-the-badge&logo=ray)](https://ray.io)
 
-**Deep Reinforcement Learning Texas Hold'em AI /德州AI/德州辅助软件源码/ 深度强化学习德州扑克AI / 深度強化學習德州撲克AI/德州AI辅助软件**  
+
 CFR + DQN + Self-play training pipeline for heads-up and 6-player No-Limit Hold'em / CFR+DQN+自对弈训练流程，支持1v1及6人无限注德州 / CFR+DQN+自對弈訓練流程，支援1v1及6人無限注德州.
 
 ## 🎯 AI实力 / AI Performance / AI實力
@@ -101,6 +101,7 @@ lr: 1e-4
 
 
 📧 Email：lihongbo9414@gmail.com
+
 ## 🎮 对战演示 / Play Demo / 對戰示範
 
 ```bash
